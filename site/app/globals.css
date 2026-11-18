@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens: Deep Teal + Coral (E02, option B).
+ * To re-theme the whole site, change the values below. Nothing else.
+ */
+:root {
+  --bg: #f8faf9;
+  --surface: #ffffff;
+  --surface-2: #eef4f3;
+  --text: #0f1a1a;
+  --text-muted: #4a5c5b;
+  --border: #d7e2e0;
+  --primary: #0f4c4a;
+  --primary-contrast: #ffffff;
+  --primary-soft: #e2efee;
+  --accent: #ff7a59;
+  --accent-hover: #ff8f73;
+  --accent-contrast: #1a0f0c;
+  --band: #0f4c4a;
+  --band-text: #f2f8f7;
+  --band-muted: #b9d3d1;
+  --success: #1f7a4d;
+  --danger: #b42318;
+  --shadow: 0 1px 2px rgb(15 26 26 / 0.04), 0 8px 24px rgb(15 26 26 / 0.06);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0a1414;
+    --surface: #0f1d1d;
+    --surface-2: #142726;
+    --text: #e8f0ef;
+    --text-muted: #9db3b1;
+    --border: #233838;
+    --primary: #5ec4bc;
+    --primary-contrast: #062120;
+    --primary-soft: #12302e;
+    --band: #0f3b3a;
+    --band-text: #f2f8f7;
+    --band-muted: #a9c7c4;
+    --success: #4ccb8a;
+    --danger: #ff8a7a;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.25);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0a1414;
+  --surface: #0f1d1d;
+  --surface-2: #142726;
+  --text: #e8f0ef;
+  --text-muted: #9db3b1;
+  --border: #233838;
+  --primary: #5ec4bc;
+  --primary-contrast: #062120;
+  --primary-soft: #12302e;
+  --band: #0f3b3a;
+  --band-text: #f2f8f7;
+  --band-muted: #a9c7c4;
+  --success: #4ccb8a;
+  --danger: #ff8a7a;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.25);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-canvas: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--border);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--primary-contrast);
+  --color-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-on-accent: var(--accent-contrast);
+  --color-band: var(--band);
+  --color-on-band: var(--band-text);
+  --color-band-muted: var(--band-muted);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --shadow-card: var(--shadow);
+  --radius-card: 12px;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+
+  /* Type scale: 14 / 17 / 20 / 24 / 32 / 44 / 60 */
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.75rem;
+  --text-4xl: 3.75rem;
+}
+
+/* Theme toggle icon: show the sun in dark mode, the moon in light mode */
+.theme-icon-sun {
+  display: none;
+}
+:root[data-theme="dark"] .theme-icon-sun {
+  display: block;
+}
+:root[data-theme="dark"] .theme-icon-moon {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-icon-sun {
+    display: block;
+  }
+  :root:not([data-theme="light"]) .theme-icon-moon {
+    display: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* E13: keep the mobile CTA bar out of the cookie banner's way. */
+html[data-consent-open] [data-mobile-cta] {
+  display: none;
+}

@@ -1,0 +1,103 @@
+export const meta = {
+  title: "How to get your startup cited by ChatGPT and Gemini",
+  metaTitle: "How to Get Your Startup Cited by ChatGPT and Gemini",
+  description:
+    "A practical guide to answer engine optimisation (AEO) for startups: be crawlable, answer-first, clearly defined and mentioned by others.",
+  author: "Dvipara Studios strategy team",
+  authorRole: null,
+  published: "2026-11-16",
+  updated: "2026-11-16",
+  category: "SEO & AI search",
+  format: "Guide",
+  pillar: null,
+  relatedService: "seo-and-ai-search",
+  answer:
+    "To get cited by ChatGPT, Gemini and Perplexity, make sure their crawlers can reach your pages, answer common buyer questions directly in the first lines of a page, describe your company consistently everywhere, add structured data, and earn mentions on sites AI assistants already trust. Then test real prompts every month and update what's missing.",
+  readingMinutes: 9,
+  primaryKeyword: "how to get cited by ChatGPT",
+};
+
+More buyers now start research by asking an AI assistant instead of typing keywords into a search box. When they ask "What are good payroll tools for a 100-person company in India?", the answer names a handful of companies, and often links to the pages it drew from. Answer engine optimisation (AEO), sometimes called generative engine optimisation (GEO), is the work of becoming one of those names.
+
+The good news for startups: AEO rewards clarity and usefulness more than domain age. The bad news: nobody can guarantee a citation, and anyone who promises one is guessing.
+
+## How AI assistants choose what to cite
+
+When an assistant answers with web access, it typically runs searches, retrieves a set of pages, and writes a summary based on the passages that best answer the question. Exact methods differ between products and change often, but three things consistently help a page get used:
+
+1. **It can be found:** the page is crawlable and indexed by the search systems the assistant relies on.
+2. **It answers the question directly:** a clear, self-contained passage the model can quote or paraphrase.
+3. **It's trusted:** the company and its claims are consistent across the web and backed by other sources.
+
+The rest of this guide turns those three into a checklist.
+
+## 1. Let the right crawlers in
+
+Check your `robots.txt` file. Some sites block AI crawlers by accident, often through a blanket rule copied from a template. Decide deliberately which ones you allow. Common user agents include:
+
+| Crawler         | Operated by | Used for                                                |
+| --------------- | ----------- | ------------------------------------------------------- |
+| `Googlebot`     | Google      | Google Search, which also grounds AI features in Search |
+| `Bingbot`       | Microsoft   | Bing search, used by Copilot and other assistants       |
+| `OAI-SearchBot` | OpenAI      | Surfacing sites in ChatGPT search                       |
+| `PerplexityBot` | Perplexity  | Surfacing sites in Perplexity answers                   |
+
+Also make sure your important content is in the HTML the server sends, not only rendered later by JavaScript. Some crawlers don't run scripts.
+
+## 2. Write answer-first pages
+
+Look at the questions your buyers ask before they buy, and give each important one a clear answer near the top of a page. A useful pattern:
+
+- **Lead with a 40–60 word answer** that makes sense on its own, as if it were quoted without the rest of the page.
+- **Follow with detail:** steps, comparisons, examples and caveats under descriptive H2 headings.
+- **Use tables for comparisons** and numbered lists for processes. Both are easy for models to extract.
+- **Date your content** and show when it was last updated.
+
+Every article on this blog starts with exactly this kind of answer box.
+
+## 3. Make your company easy to describe
+
+Assistants need to know what you are before they can recommend you. Be boringly consistent:
+
+- Use one short description of what you do, for whom, and where, on your homepage, About page, LinkedIn, Crunchbase and directory listings.
+- Add `Organization` structured data with your name, logo, URL and social profiles, and `FAQPage`, `Article` or `Product` data where relevant.
+- Publish the facts buyers compare: pricing model, integrations, locations served, who it's not for.
+
+If you describe yourself three different ways in three places, an assistant may describe you in a fourth.
+
+## 4. Earn mentions where assistants already look
+
+Your own site is only part of the picture. Assistants often cite third-party pages: comparison articles, review platforms, community threads, industry directories and news coverage.
+
+- Get listed on the review and directory sites your category uses.
+- Contribute genuinely useful answers in communities your buyers read.
+- Pitch data or opinions to newsletters and publications in your niche.
+- Ask happy customers for public reviews.
+
+This is slow work, and it compounds.
+
+## 5. Build comparison and "best for" pages honestly
+
+Many buyer prompts are comparisons: "X vs Y", "best tool for Z", "alternatives to W". Publish honest pages that answer them, including where a competitor is the better fit. Balanced pages are more useful to readers, and more likely to be quoted than pure sales copy.
+
+## 6. Consider an llms.txt file, without expecting miracles
+
+`llms.txt` is a proposed convention: a plain-text summary of your site and key links, placed at `/llms.txt`. It's cheap to add and helps any tool that reads it, but there's no public confirmation that the major assistants rely on it today. Treat it as a small extra, not a strategy. You can see [ours here](/llms.txt).
+
+## 7. Measure it every month
+
+AEO is hard to track, so set up a simple routine:
+
+1. **Keep a prompt list:** 20–30 questions your buyers really ask, phrased the way they would type them.
+2. **Run them monthly** in ChatGPT, Gemini, Perplexity and Copilot. Note whether you're mentioned, how you're described, and which pages are cited.
+3. **Watch referrals:** check your analytics for visits from chatgpt.com, perplexity.ai, gemini.google.com and copilot.microsoft.com.
+4. **Fix gaps:** when a competitor is cited and you aren't, look at the page being used and ask what it answers that yours doesn't.
+
+## A 30-day AEO starter plan
+
+- **Week 1:** audit `robots.txt`, server-rendered content and structured data. Write your one-line company description and use it everywhere.
+- **Week 2:** build your prompt list and record a baseline.
+- **Week 3:** rewrite your five most important pages answer-first, and publish one honest comparison page.
+- **Week 4:** claim your directory and review listings, then re-run the prompt list.
+
+Want to know where your site stands today? Our [free growth analysis](/free-growth-analysis/) includes an SEO and AI-search readiness score from TroviqAI's Scout agent, reviewed by a strategist, with the fixes ranked by impact. Or see how we run this as a service on our [SEO and AI search page](/services/seo-and-ai-search/).

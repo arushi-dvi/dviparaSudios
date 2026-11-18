@@ -1,0 +1,19 @@
+# Dependencies and builds
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: never commit real keys (site/.env.example is the template)
+.env*
+!.env.example
+
+# Local data and tooling
+.data/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+~$*
