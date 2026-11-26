@@ -11,7 +11,7 @@ export const site = {
   email: "hello@dviparastudios.com",
   phone: "+91 99457 26614", // display format
   whatsapp: "919945726614", // international format, digits only
-  calendlyUrl: "", // TODO: Calendly event link
+  calendlyUrl: "https://calendly.com/dviparastudios/30min",
   address: {
     line1: "BHIVE Premium HSR Sector 6, L-148, 5th Main Rd",
     line2: "near Rajesh Jewellers, Sector 6, HSR Layout",

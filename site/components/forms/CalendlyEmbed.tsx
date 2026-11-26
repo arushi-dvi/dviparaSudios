@@ -26,7 +26,7 @@ export function CalendlyEmbed({ url }: { url: string }) {
   return (
     <>
       <div
-        className="calendly-inline-widget min-h-[700px] w-full"
+        className="calendly-inline-widget h-[780px] w-full min-w-[320px]"
         data-url={src}
       />
       <Script
