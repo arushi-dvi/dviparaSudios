@@ -27,8 +27,8 @@ const whileYouWait = [
   },
   {
     href: "/pricing/",
-    title: "See plans and prices",
-    body: "Published prices, month-to-month, no lock-in.",
+    title: "See pricing",
+    body: "Pricing details on TroviqAI, or book a call and we'll scope it.",
   },
   {
     href: "/services/",

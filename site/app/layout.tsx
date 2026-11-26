@@ -96,7 +96,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   postalCode: site.address.postalCode,
                   addressCountry: "IN",
                 },
-                sameAs: Object.values(site.social).filter(Boolean),
               },
               {
                 "@type": "WebSite",

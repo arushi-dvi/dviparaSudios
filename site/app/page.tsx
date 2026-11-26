@@ -37,7 +37,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Dvipara Studios: Growth Marketing for Startups",
   description:
-    "The AI-native growth team for pre-seed to Series A startups. Senior strategists plus TroviqAI. Live in 14 days, published prices, month-to-month.",
+    "The AI-native growth team for pre-seed to Series A startups. Senior strategists plus TroviqAI. Live in 14 days, month-to-month.",
   path: "/",
 });
 
@@ -84,7 +84,7 @@ export default function HomePage() {
             </h1>
             <p className="text-muted mt-6 max-w-xl text-lg md:text-xl">
               Senior strategists plus TroviqAI&apos;s six AI agents. Live in 14
-              days, published prices, month-to-month.
+              days, month-to-month.
             </p>
             <AnalysisForm location="hero" className="mt-8" />
             <p className="text-muted mt-3 text-sm">
@@ -400,15 +400,16 @@ export default function HomePage() {
           <div className="max-w-2xl">
             <Eyebrow className="mb-3">Pricing</Eyebrow>
             <h2 id="pricing-title" className="text-2xl font-bold md:text-3xl">
-              Published prices. Month-to-month. No lock-in.
+              Pricing that fits what you need
             </h2>
             <p className="text-muted mt-4 text-lg">
-              Three packages, from a one-off Launch Sprint to an embedded Scale
-              team. Every retainer runs on a 30-day rolling contract.
+              From a one-off Launch Sprint to an embedded Scale team. See
+              pricing details on TroviqAI, or book a call and we&apos;ll scope
+              it with you.
             </p>
           </div>
           <ButtonLink href="/pricing/" size="lg" variant="secondary" arrow>
-            See plans and prices
+            See pricing
           </ButtonLink>
         </div>
       </Section>

@@ -2,7 +2,6 @@ import Link from "next/link";
 import { footerNav } from "@/content/navigation";
 import { CookieSettingsButton } from "@/components/consent/ConsentManager";
 import { addressLines, site } from "@/content/site";
-import { InstagramIcon, LinkedinIcon } from "@/components/ui/BrandIcons";
 import { Container } from "@/components/ui/Layout";
 import { LogoMark } from "./Logo";
 import { NewsletterForm } from "./NewsletterForm";
@@ -73,28 +72,6 @@ export function Footer() {
             Powered by TroviqAI
           </a>
           <div className="flex items-center gap-2">
-            {site.social.linkedin && (
-              <a
-                href={site.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                className="hover:bg-on-band/10 grid size-11 place-items-center rounded-full"
-              >
-                <LinkedinIcon className="size-5" />
-              </a>
-            )}
-            {site.social.instagram && (
-              <a
-                href={site.social.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="hover:bg-on-band/10 grid size-11 place-items-center rounded-full"
-              >
-                <InstagramIcon className="size-5" />
-              </a>
-            )}
             <a
               href={`mailto:${site.email}`}
               className="text-sm underline-offset-4 hover:underline"
@@ -115,10 +92,8 @@ export function Footer() {
             >
               {site.phone}
             </a>
-            {site.companyRegistration && (
-              <> · LLPIN {site.companyRegistration}</>
-            )}
-            {site.gstin && <> · GSTIN {site.gstin}</>}
+            {" "}
+            · LLPIN {site.llpin}
           </p>
           <p>
             © {site.copyrightYear} {site.legalName}. All rights reserved.

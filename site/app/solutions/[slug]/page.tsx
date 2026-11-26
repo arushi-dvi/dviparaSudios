@@ -149,7 +149,7 @@ export default async function SolutionPage({
               sub={plan.summary}
             />
             <ButtonLink href="/pricing/" variant="link" arrow className="-mt-6">
-              Compare all plans
+              See pricing
             </ButtonLink>
           </div>
           <PricingCard plan={plan} />

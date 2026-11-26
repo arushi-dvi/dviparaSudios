@@ -27,7 +27,7 @@ export default function Page() {
             Book a strategy call
           </ButtonLink>
           <ButtonLink href="/pricing/" variant="secondary" size="lg">
-            See plans and prices
+            See pricing
           </ButtonLink>
         </div>
       </PageHeader>

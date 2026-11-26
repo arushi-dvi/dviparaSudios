@@ -14,7 +14,6 @@ import {
   Card,
   Container,
   Eyebrow,
-  Placeholder,
   Section,
   SectionHeader,
 } from "@/components/ui/Layout";
@@ -197,13 +196,7 @@ export default async function ServicePage({
           <div>
             <Eyebrow className="mb-3">Pricing</Eyebrow>
             <h2 id="price-title" className="text-2xl font-bold md:text-3xl">
-              {s.priceFrom ? (
-                `From ${s.priceFrom} / month`
-              ) : (
-                <>
-                  From <Placeholder>₹ price</Placeholder> / month
-                </>
-              )}
+              Pricing scoped to what you need
             </h2>
             <p className="text-muted mt-3">
               Included in{" "}
@@ -226,7 +219,7 @@ export default async function ServicePage({
             </p>
           </div>
           <ButtonLink href="/pricing/" variant="secondary" size="lg">
-            Compare plans
+            See pricing
           </ButtonLink>
         </div>
       </Section>

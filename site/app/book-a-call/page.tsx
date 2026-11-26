@@ -17,7 +17,7 @@ const agenda = [
   "Where you are: stage, team, channels and numbers",
   "What's working, and where growth is leaking",
   "The one or two channels we'd focus on first",
-  "Which package fits, with published prices",
+  "Which plan fits, and what it would cost",
   "Honest advice, even if we're not the right fit",
 ];
 

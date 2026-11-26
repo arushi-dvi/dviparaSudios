@@ -14,7 +14,7 @@ import type {
 } from "@/content/types";
 import { agentById } from "@/content/troviqai";
 import { ButtonLink } from "./Button";
-import { Card, Placeholder } from "./Layout";
+import { Card } from "./Layout";
 import { cn } from "@/lib/cn";
 import { formatDate } from "@/lib/format";
 
@@ -205,10 +205,16 @@ export function PricingCard({
       )}
       <p className="text-primary text-sm font-bold">{plan.forWho}</p>
       <h3 className="mt-1 text-xl font-bold">{plan.name}</h3>
-      <p className="mt-3 text-2xl font-bold">
-        {plan.priceLabel ?? <Placeholder>₹ price</Placeholder>}
+      {plan.priceLabel && (
+        <p className="mt-3 text-2xl font-bold">{plan.priceLabel}</p>
+      )}
+      <p
+        className={
+          plan.priceLabel ? "text-muted text-sm" : "text-muted mt-3 text-sm"
+        }
+      >
+        {plan.billing}
       </p>
-      <p className="text-muted text-sm">{plan.billing}</p>
       <p className="text-muted mt-4">{plan.summary}</p>
       {!compact && (
         <ul className="mt-5 flex-1 space-y-2.5">

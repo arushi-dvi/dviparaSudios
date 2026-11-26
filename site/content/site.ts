@@ -1,4 +1,4 @@
-// Global facts in one place (E01). Values marked TODO need the team's input.
+// Global facts in one place (E01).
 
 export const site = {
   name: "Dvipara Studios",
@@ -20,16 +20,11 @@ export const site = {
     postalCode: "560102",
     country: "India",
   },
-  companyRegistration: "", // TODO: LLPIN
-  gstin: "", // TODO
+  llpin: "ADD-5059",
   copyrightYear: 2026, // static on purpose: prerendered pages can't call new Date()
-  social: {
-    linkedin: "", // TODO
-    instagram: "", // TODO
-    x: "",
-  },
   troviqai: {
     url: "https://troviqai.com",
+    pricingUrl: "https://troviqai.com/pricing",
     waitlistUrl: "https://troviqai.com/demo",
     owner: "Yogam Venture",
     ownerUrl: "https://www.yogamventure.com/",
@@ -41,7 +36,6 @@ export const site = {
   },
   promises: [
     "Live in 14 days",
-    "Published prices",
     "Month-to-month",
     "Reporting on pipeline, not impressions",
   ],
