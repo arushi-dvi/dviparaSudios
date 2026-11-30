@@ -1,9 +1,13 @@
 import type { TeamMember } from "./types";
 
-// E11: the people behind the AI. Add real people only, with their approval.
-// Photos go in public/team/ (square, at least 400px, WebP). While this list is
-// empty, /about/ shows a placeholder instead of invented profiles.
-export const team: TeamMember[] = [];
+// E11: the founders, as approved by leadership (Nov 2026).
+// Photos go in public/team/ (square, at least 400px, WebP); without one the
+// card shows initials. history and linkedin are optional.
+export const team: TeamMember[] = [
+  { name: "Shrinivas SS", role: "Founder" },
+  { name: "Kameswari SSL", role: "Founder" },
+  { name: "Girija Balan", role: "Founder" },
+];
 
 // Open roles for the careers teaser. Empty = "we're always happy to hear from" note.
 export const openRoles: { title: string; type: string }[] = [];

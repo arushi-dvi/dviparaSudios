@@ -127,6 +127,15 @@ export function TestimonialCard({ t }: { t: Testimonial }) {
   );
 }
 
+/** "Kameswari SSL" -> "KS": first letter of the first two words. */
+function initials(name: string) {
+  return name
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((w) => w[0]?.toUpperCase() ?? "")
+    .join("");
+}
+
 export function TeamCard({ m }: { m: TeamMember }) {
   return (
     <Card className="flex h-full flex-col">
@@ -140,13 +149,17 @@ export function TeamCard({ m }: { m: TeamMember }) {
         />
       ) : (
         <div
-          className="bg-surface-2 mb-4 aspect-square w-full rounded-lg"
+          className="bg-primary text-on-primary mb-5 grid size-16 place-items-center rounded-full text-xl font-bold"
           aria-hidden
-        />
+        >
+          {initials(m.name)}
+        </div>
       )}
-      <h3 className="font-bold">{m.name}</h3>
-      <p className="text-primary text-sm">{m.role}</p>
-      <p className="text-muted mt-2 flex-1 text-sm">{m.history}</p>
+      <h3 className="text-lg font-bold">{m.name}</h3>
+      <p className="text-primary text-sm font-bold">{m.role}</p>
+      {m.history && (
+        <p className="text-muted mt-2 flex-1 text-sm">{m.history}</p>
+      )}
       {m.linkedin && (
         <a
           href={m.linkedin}

@@ -115,7 +115,7 @@ export interface Testimonial {
 export interface TeamMember {
   name: string;
   role: string;
-  history: string;
+  history?: string;
   linkedin?: string;
   photo?: string;
 }

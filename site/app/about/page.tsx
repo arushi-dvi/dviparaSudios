@@ -17,7 +17,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "About Dvipara Studios",
   description:
-    "Meet the senior strategists behind Dvipara Studios, the AI-native growth team for startups.",
+    "Meet the founders of Dvipara Studios, the AI-native growth team for startups.",
   path: "/about/",
 });
 
@@ -55,8 +55,8 @@ export default function Page() {
             </p>
             <p>
               We started Dvipara Studios to offer a fourth option: a small
-              senior team that moves at startup speed, publishes its prices and
-              works month to month. What makes that possible is TroviqAI, an
+              senior team that moves at startup speed and works month to
+              month. What makes that possible is TroviqAI, an
               agentic AI platform that researches companies and markets, drafts
               content and outreach, and tracks results, with a person approving
               every step.
@@ -86,11 +86,11 @@ export default function Page() {
         <SectionHeader
           id="team-title"
           eyebrow="The team"
-          title="The people who approve every output"
-          sub="Every client has a named senior strategist. These are the people behind the work."
+          title="Our founders"
+          sub="The people behind Dvipara Studios."
         />
         {team.length > 0 ? (
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {team.map((m) => (
               <TeamCard key={m.name} m={m} />
             ))}
